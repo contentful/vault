@@ -77,7 +77,7 @@
     <mockito.version>5.25.0</mockito.version>
 
     <!-- Build Dependencies -->
-    <build-helper.version>3.8.0</build-helper.version>
+    <build-helper.version>3.9.0</build-helper.version>
   </properties>
 
   <repositories>
